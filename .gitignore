@@ -1,0 +1,77 @@
+# .NET build output
+[Bb]in/
+[Oo]bj/
+[Aa]rtifacts/
+[Pp]ublish/
+[Tt]est[Rr]esults/
+[Cc]overage/
+coverage.*
+*.coverage
+*.coveragexml
+
+# NuGet and generated tooling files
+packages/
+*.nupkg
+*.snupkg
+*.nuget.g.props
+*.nuget.g.targets
+project.lock.json
+project.fragment.lock.json
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscaches
+*.sln.docstates
+*.rsuser
+
+# JetBrains Rider / ReSharper
+.idea/
+*.sln.iml
+*.DotSettings.user
+_ReSharper*/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+secrets.json
+secrets.*.json
+**/appsettings.Local.json
+**/appsettings.*.Local.json
+**/appsettings.Development.json
+**/appsettings.*.Development.json
+
+# Local logs, temporary files, and dumps
+[Ll]ogs/
+*.log
+*.tmp
+*.temp
+*.dmp
+*.stackdump
+
+# Local database files (remove/override these rules for fixtures meant to be committed)
+*.db
+*.sqlite
+*.sqlite3
+
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+.TemporaryItems/
+.VolumeIcon.icns
+.DocumentRevisions-V100/
+.AppleDB
+.AppleDesktop
+
+# Per-user IDE/editor files
+*.swp
+*.swo
+*~
