@@ -2,8 +2,8 @@ name: Build
 run-name: ${{ github.ref_name }}_${{ github.run_started_at }}
 
 env:
-  SOLUTION_PATH: 'TicketManagement.slnx'
-  API_PROJECT_PATH: 'TicketManagement.API/TicketManagement.API.csproj'
+  SOLUTION_PATH: 'Backend/TicketManagement.slnx'
+  API_PROJECT_PATH: 'Backend/TicketManagement.API/TicketManagement.API.csproj'
   DOTNET_VERSION: '10.0.x'
   BUILD_CONFIGURATION: 'Release'
 
