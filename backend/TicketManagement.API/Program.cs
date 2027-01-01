@@ -2,18 +2,23 @@ using Microsoft.AspNetCore.Diagnostics.HealthChecks;
 using TicketManagement.API;
 using TicketManagement.API.Middleware;
 using TicketManagement.Infrastructure.Persistence;
+using TicketManagement.Application.Features.Tickets.Commands;
 using Microsoft.EntityFrameworkCore;
 using Scalar.AspNetCore;
+using TicketManagement.Infrastructure;
 
 var builder = WebApplication.CreateBuilder(args);
-
-builder.Services.AddDbContext<ApplicationDbContext>(options =>
-    options.UseSqlServer(
-        builder.Configuration.GetConnectionString("DefaultConnection")));
 
 builder.Services.AddControllers();
 builder.Services.AddOpenApi();
 builder.Services.AddHealthChecks();
+builder.Services.AddInfrastructure(builder.Configuration);
+
+builder.Services.AddMediatR(cfg =>
+{
+    cfg.RegisterServicesFromAssembly(
+        typeof(CreateTicketCommand).Assembly);
+});
 
 var app = builder.Build();
 

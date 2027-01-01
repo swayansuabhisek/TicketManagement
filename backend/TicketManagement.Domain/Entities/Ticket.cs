@@ -9,7 +9,7 @@ public class Ticket
     public string Description { get; set; } = string.Empty;
     public string AcceptanceCriteria { get; set; } = string.Empty;
     public TicketStatus Status { get; set; } = TicketStatus.Open;
-    public TicketPriority Priority { get; set; } = TicketPriority.Medium;
+    public TicketPriority Priority { get; set; } = TicketPriority.Low;
     public string Assignee { get; set; } = string.Empty;
     public Guid CreatedBy { get; set; }
     public DateTime CreatedAt { get; set; } = DateTime.UtcNow;

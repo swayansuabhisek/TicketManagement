@@ -1,6 +1,7 @@
 # .NET build output
 [Bb]in/
 [Oo]bj/
+**/bin\\Release/
 [Aa]rtifacts/
 [Pp]ublish/
 [Tt]est[Rr]esults/

@@ -1,9 +1,10 @@
 using TicketManagement.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
+using TicketManagement.Application.Common.Interfaces;
 
 namespace TicketManagement.Infrastructure.Persistence;
 
-public class ApplicationDbContext : DbContext
+public class ApplicationDbContext : DbContext, IApplicationDbContext
 {
     public ApplicationDbContext(
         DbContextOptions<ApplicationDbContext> options)

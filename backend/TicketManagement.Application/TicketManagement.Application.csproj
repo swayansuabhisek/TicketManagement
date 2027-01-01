@@ -7,8 +7,17 @@
     </PropertyGroup>
 
     <ItemGroup>
-      <Folder Include="Features\Tickets\Commands\" />
+      <PackageReference Include="MediatR" />
+      <PackageReference Include="Microsoft.EntityFrameworkCore" />
+      <PackageReference Include="Microsoft.Extensions.Configuration" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Folder Include="Common\" />
       <Folder Include="Features\Tickets\Queries\" />
     </ItemGroup>
 
+    <ItemGroup>
+      <ProjectReference Include="..\TicketManagement.Domain\TicketManagement.Domain.csproj" />
+    </ItemGroup>
 </Project>
